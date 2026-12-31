@@ -1,0 +1,7 @@
+streamlit
+langgraph
+requests
+pandas
+numpy
+pillow
+pypdf
